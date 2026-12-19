@@ -2,7 +2,7 @@
   "hullName": "Rime",
   "hullId": "diable_superrime_EX",
   "hullSize": "CRUISER",
-  "spriteName": "graphics/jg/ships/diableavionics_rime_military_EX.png",
+  "spriteName": "graphics/jg/ships/diableavionics_rime_EX.png",
   "style": "HIGH_TECH",
   "height": 286,
   "width": 172,
@@ -14,6 +14,8 @@
   "builtInMods": [
     "operations_center",
     "ecm",
+	"missleracks",
+	"diableavionics_compactdecksExtra",
     "diable_missile_select_Rime"
   ],
   "weaponSlots": [

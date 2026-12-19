@@ -25,18 +25,18 @@
             }
         },
         {
-            "autofire": false,
+            "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0004": "diable_Heatblastrifle",
-                "WS0005": "diable_Heatblastrifle",
+                "WS0001": "diableavionics_opfergv",
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "diableavionics_opfergv",
+                "WS0005": "diable_mostro2",
+                "WS0004": "diable_mostro2",
             }
         },
         {

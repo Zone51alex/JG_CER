@@ -2,7 +2,7 @@
   "hullName": "Pandemonium(EX2)",
   "hullId": "diable_pandemonium_EX2",
   "hullSize": "CAPITAL_SHIP",
-  "spriteName": "graphics/royalblue/ships/diableavionics_pandemonium.png",
+  "spriteName": "graphics/jg/ships/corvid_pandemoniumMK1.png",
   "style": "HIGH_TECH",
   "height": 610,
   "width": 356,

@@ -52,10 +52,11 @@
 				"sm_selector_2":"ReioiBox Missiles",
 				"sm_selector":"Remove this hullmod to switch between Missile Modes.",
 				
-				"grandFN":"Admiral",
-				"grandLN":"Y11",
+				
 				"grandFleet":"Pina Colada Task Force",
 				"grandShip":"CESN Starbound",
+				"grandFN":"",
+				"grandLN":"",
 				
 				"1stFleet":"Pina Colada Task Force",
 				"1stFlagship":"CESN Black Pearl",
@@ -69,8 +70,8 @@
 				
 				"3rdFleet":"Corvid Fast Patrol Fleet",
 				"3rdFlagship":"CESN Khrizantema",
-				"3rdFleetFN":"Josh",
-				"3rdFleetLN":"",
+				"3rdFleetFN":"Admiral",
+				"3rdFleetLN":"Josh",
 				
 				"4thFleet":"Corvid Wolfpack Fleet",
 				"4thFlagship":"CESN Railjack",

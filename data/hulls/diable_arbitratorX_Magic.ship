@@ -1,0 +1,71 @@
+{
+  "hullName": "Arbitrator M",
+  "hullId": "diable_arbitratorX_Magic",
+  "hullSize": "FIGHTER",
+  "spriteName": "graphics/jg/ships/arbitratorX/corvid_arbitrator_defender.png",
+  "style": "DA_WANZER",
+  "height": 44,
+  "width": 28,
+  "center": [14, 17],
+  "collisionRadius": 26.5,
+  "shieldCenter": [4.5, 0],
+  "shieldRadius": 23.5,
+  "viewOffset": 0,
+  "builtInWeapons": {
+    "WS0001": "diable_ilis_pd",
+    "WS0002": "diable_magicboxbuiltin"
+  },
+  "weaponSlots": [
+    {
+      "id": "WS0001",
+      "size": "SMALL",
+      "type": "BUILT_IN",
+      "mount": "HIDDEN",
+      "arc": 10,
+      "angle": 0,
+      "locations": [12, 5.5]
+    },
+    {
+      "id": "WS0002",
+      "size": "SMALL",
+      "type": "BUILT_IN",
+      "mount": "HIDDEN",
+      "arc": 10,
+      "angle": 0,
+      "locations": [7, -4]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-13, 0],
+      "length": 20.5,
+      "width": 6,
+      "angle": 180,
+      "contrailSize": 6,
+      "style": "DiableAvionicsTrail"
+    },
+    {
+      "location": [-12, 6.5],
+      "length": 10,
+      "width": 3,
+      "angle": 180,
+      "contrailSize": 3,
+      "style": "DiableAvionicsTrail"
+    },
+    {
+      "location": [-12, -6.5],
+      "length": 10,
+      "width": 3,
+      "angle": 180,
+      "contrailSize": 3,
+      "style": "DiableAvionicsTrail"
+    }
+  ],
+  "bounds": [
+    10, 8,
+    -12, 13,
+    -12, -13,
+    10, -7,
+    26, 1
+  ]
+}

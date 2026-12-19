@@ -16,7 +16,7 @@
     "weaponGroups": [
         {
             "autofire": false,
-            "mode": "ALTERNATING",
+            "mode": "LINKED",
             "weapons": {
                 "WS0007": "diable_reioibox",
                 "WS0008": "diable_reioibox",
@@ -33,28 +33,28 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "diable_buckshot",
+                "WS0001": "diableavionics_gravemg",
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0003": "diableavionics_graveac",
-                "WS0002": "diableavionics_graveac",
-                "WS0004": "diableavionics_graveac",
+                "WS0003": "diableavionics_artassault",
+                "WS0005": "diableavionics_artassault",
+                "WS0004": "diableavionics_artassault",
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0005": "diableavionics_burchel",
+                "WS0002": "diableavionics_burchel",
             }
         },
     ],
     "wings": [
-        "diableavionics_hoar_wing",
+        "diable_arbitratorX_magic_wing",
     ],
     "modules": [],
 }

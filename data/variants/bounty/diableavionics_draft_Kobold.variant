@@ -1,0 +1,53 @@
+{
+    "displayName": "Kobold",
+    "fluxCapacitors": 5,
+    "fluxVents": 10,
+    "goalVariant": true,
+    "hullId": "diableavionics_draft",
+    "hullMods": [],
+    "permaMods": [
+        "ML_skinSwap",
+        "insulatedengine",
+        "nav_relay",
+        "reinforcedhull",
+        "sc_skill_controller",
+    ],
+    "sMods": [
+        "insulatedengine",
+        "nav_relay",
+        "reinforcedhull",
+    ],
+    "suppressedMods": [],
+    "variantId": "diableavionics_draft_Kobold",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "diableavionics_hexafire",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0002": "diableavionics_micromissile",
+                "WS0003": "diableavionics_micromissile",
+                "WS0004": "diableavionics_micromissile",
+                "WS0005": "diableavionics_micromissile",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0008": "diableavionics_graveac",
+                "WS0007": "diableavionics_graveac",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [
+        {"WS0000": "diableavionics_draftarmormodule_Kobold"},
+    ],
+}

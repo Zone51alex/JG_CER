@@ -2,7 +2,7 @@
   "hullName": "Burst",
   "hullId": "diable_burst",
   "hullSize": "DESTROYER",
-  "spriteName": "graphics/da/ships/diableavionics_burstDA.png",
+  "spriteName": "graphics/jg/ships/corvid_burst.png",
   "style": "HIGH_TECH",
   "height": 291,
   "width": 99,
@@ -13,7 +13,8 @@
   "viewOffset": 0,
   "builtInMods": [
     "diable_crampedmissile",
-    "missleracks"
+    "missleracks",
+	"diableavionics_compactdecksExtra"
   ],
   "builtInWeapons": {
     "WS0005": "diable_srabbuiltin",

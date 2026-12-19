@@ -1,21 +1,25 @@
 {
   "id": "diableavionics_versant_EX_harvest_LEFT",
   "specClass": "projectile",
-  "projectileSpecId": "diableavionics_Raycast_shot",
+  "projectileSpecId": "diableavionics_JetLagCarbine_shot",
   "type": "ENERGY",
   "size": "MEDIUM",
   "displayArcRadius": 500,
-  "turretSprite": "graphics/jg/ships/jetlag/diableavionics_versant_gunLeft.png",
-  "hardpointSprite": "graphics/jg/ships/jetlag/diableavionics_versant_gunLeft.png",
+  "turretSprite": "graphics/jg/ships/jetlag/diableavionics_Goblin_sickleLeft.png",
+  "hardpointSprite": "graphics/jg/ships/jetlag/diableavionics_Goblin_sickleLeft.png",
+  "visualRecoil": 1.5,
+  "renderHints": [
+    RENDER_BARREL_BELOW
+  ],
   "turretOffsets": [
-    35.5,
+    31.5,
     4
   ],
   "turretAngleOffsets": [
     0
   ],
   "hardpointOffsets": [
-    54.5,
+    50.5,
     4
   ],
   "hardpointAngleOffsets": [
@@ -23,20 +27,21 @@
   ],
   "barrelMode": "ALTERNATING",
   "animationType": "MUZZLE_FLASH",
+  "interruptibleBurst": true,
   "autocharge": true,
   "muzzleFlashSpec": {
-    "length": 33,
-    "spread": 7,
+    "length": 60,
+    "spread": 10,
     "particleSizeMin": 15,
-    "particleSizeRange": 25,
+    "particleSizeRange": 40,
     "particleDuration": 0.1,
-    "particleCount": 7,
+    "particleCount": 15,
     "particleColor": [
-      109,
-      234,
-      109,
-      220
+      195,
+      150,
+      255,
+      255
     ]
   },
-  "fireSoundTwo": "diableavionics_harvest_firing"
+  "fireSoundTwo": "diableavionics_virtuousBlaster_fire"
 }

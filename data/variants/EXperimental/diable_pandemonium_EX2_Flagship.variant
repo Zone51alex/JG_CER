@@ -5,7 +5,7 @@
     "goalVariant": true,
     "hullId": "diable_pandemonium_EX2",
     "hullMods": [
-        "diableavionics_sniperkit",
+        "corvid_sniperkit",
         "hardenedshieldemitter",
         "stabilizedshieldemitter",
         "turretgyros",

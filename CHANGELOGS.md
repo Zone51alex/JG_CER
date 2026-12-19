@@ -1,3 +1,14 @@
+Version 0.1.2
+- Chieftain: Flux dissipation 650 → 500
+- Chieftain (CER): Flux dissipation 650 → 500
+- Mostro Gemini Cannon: OP 10 → 11
+- HeatBlast Rifle: Reworked into a close-range burst weapon, Ammo to 4, Ammo\sec to 0.25, Chargedown from 5 to 0.5, Burst Size from 1 to 4, Burst Delay from 0.8333 to 0.20 and Damage\shot from 800 to 200.
+- Added missing descriptions for Pulsar Twin Lance and HeatBlast Rifle.
+- Thunderbolt Arm Rack: Added SYSTEM tag to hints.
+- Thrush LRM Bay: Added SYSTEM tag to hints.
+- Restored the Magicbox PD Pod description.
+- Ported Corvid's BetterDA 0.9.3E – Tidal Edition to 0.1.2-OF.
+
 Version 0.1.1
 - Added the Dagger Class.
 - Modified the Storm Cer and Storm EX

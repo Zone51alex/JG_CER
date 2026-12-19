@@ -1,7 +1,7 @@
 {
     "displayName": "Flagship",
     "fluxCapacitors": 10,
-    "fluxVents": 8,
+    "fluxVents": 6,
     "goalVariant": true,
     "hullId": "diable_versant_EX",
     "hullMods": [
@@ -12,8 +12,7 @@
         "turretgyros",
         "unstable_injector",
     ],
-    "permaMods": [
-    ],
+    "permaMods": [],
     "sMods": [],
     "suppressedMods": [],
     "variantId": "diable_versant_EX_Flagship",

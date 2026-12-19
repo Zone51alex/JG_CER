@@ -1,0 +1,123 @@
+{
+  "hullName": "Coldfront",
+  "hullId": "diable_coldfront_cer",
+  "hullSize": "FRIGATE",
+  "spriteName": "graphics/jg/ships/corvid_coldfront_cer.png",
+  "style": "HIGH_TECH",
+  "height": 166,
+  "width": 75,
+  "center": [37, 80],
+  "collisionRadius": 86,
+  "shieldCenter": [11.5, -0.5],
+  "shieldRadius": 76.5,
+  "viewOffset": 0,
+  "builtInMods": [
+    "eccm",
+    "operations_center",
+	"diableavionics_mountBI",
+  ],
+  "builtInWeapons": {
+    "WS0001": "diable_srabbuiltin",
+    "WS0002": "diable_microbuiltin",
+    "WS0003": "diable_microbuiltin",
+    "WS0005": "diable_microbuiltin"
+  },
+  "weaponSlots": [
+    {
+      "id": "WS0001",
+      "size": "MEDIUM",
+      "type": "BUILT_IN",
+      "mount": "HARDPOINT",
+      "arc": 10,
+      "angle": 0,
+      "locations": [28, -15]
+    },
+    {
+      "id": "WS0003",
+      "size": "SMALL",
+      "type": "BUILT_IN",
+      "mount": "HIDDEN",
+      "arc": 0,
+      "angle": -90,
+      "locations": [-7.5, -25.5]
+    },
+    {
+      "id": "WS0004",
+      "size": "SMALL",
+      "type": "UNIVERSAL",
+      "mount": "TURRET",
+      "arc": 270,
+      "angle": 60,
+      "locations": [-9, 15]
+    },
+    {
+      "id": "WS0002",
+      "size": "SMALL",
+      "type": "BUILT_IN",
+      "mount": "HIDDEN",
+      "arc": 0,
+      "angle": -90,
+      "locations": [-11.5, -25.5]
+    },
+    {
+      "id": "WS0005",
+      "size": "SMALL",
+      "type": "BUILT_IN",
+      "mount": "HIDDEN",
+      "arc": 0,
+      "angle": -90,
+      "locations": [-15.5, -25.5]
+    }
+  ],
+  "engineSlots": [
+    {
+      "location": [-61, -2.5],
+      "length": 30,
+      "width": 7,
+      "angle": 180,
+      "contrailSize": 7,
+      "style": "DiableAvionicsTrail"
+    },
+    {
+      "location": [-40, -9.5],
+      "length": 30,
+      "width": 7,
+      "angle": 180,
+      "contrailSize": 7,
+      "style": "DiableAvionicsTrail"
+    },
+    {
+      "location": [-37, -15.5],
+      "length": 30,
+      "width": 7,
+      "angle": 180,
+      "contrailSize": 7,
+      "style": "DiableAvionicsTrail"
+    },
+    {
+      "location": [-34, -21.5],
+      "length": 30,
+      "width": 7,
+      "angle": 180,
+      "contrailSize": 7,
+      "style": "DiableAvionicsTrail"
+    }
+  ],
+  "bounds": [
+    54, -2,
+    86, 1,
+    83, 6,
+    25, 12,
+    -19, 30,
+    -46, 29,
+    -50, 17,
+    -61, 2,
+    -61, -8,
+    -42, -8,
+    -29, -35,
+    3, -34.5,
+    35, -24,
+    35, -7,
+    49, -7
+  ]
+}

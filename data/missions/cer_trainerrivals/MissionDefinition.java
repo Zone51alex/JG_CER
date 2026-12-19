@@ -34,7 +34,7 @@ public class MissionDefinition implements MissionDefinitionPlugin {
 		// files in data/variants and data/variants/fighters
 		
 				//Standard Ships
-				api.addToFleet(FleetSide.PLAYER, "diable_dagger_Assault", FleetMemberType.SHIP,"CESN Punch Above", true);
+				api.addToFleet(FleetSide.PLAYER, "diable_dagger_Energy", FleetMemberType.SHIP,"CESN Punch Above", true);
 				
 		// Mark both ships as essential - losing either one results
 		// in mission failure. Could also be set on an enemy ship,

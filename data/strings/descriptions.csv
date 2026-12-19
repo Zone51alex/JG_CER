@@ -57,6 +57,38 @@ diable_calm_cer,SHIP,"Meant for general support of fleet operations, the Calm-cl
 The design's most singular feature is its ship-wide cooperation protocol system. This allows Calms to enhance some of their systems in conjunction with their drones' selected behavior. 
 
 The Calm series is built upon a monolithic frame of Neo-steel upon which the reactive armor composite plates are attached to the outside while the internals are assembled through the honeycomb structure. This slightly inefficient process is leveraged to provide adequate structural strength while allowing a larger mass budget to be dedicated toward armor, missile emplacements and the relatively overpowered X-pulse fusion engines.",,,
+diable_coldfront_cer,SHIP,"As Corvid Engineering & Recovery expanded its frigate-heavy fleets, the need arose for a dedicated command vessel — one that could let a captain coordinate and support the frontlines without placing themselves directly in the line of fire. Rather than developing a new hull from scratch, Corvid turned to a salvaged Black Lotus Yards Coldfront, stripped of its original survey-ship pretenses and rebuilt into a purpose-fit command frigate.
+
+Sharing the same ship system as Corvid's own Burst-class, the Coldfront (CER) trades the base hull's modest civilian profile for a support role tailored to frigate squadrons — coordinating and reinforcing allied ships in the fight rather than leading the charge itself. It's a fitting reuse of the Coldfront's inherent flexibility: a hull once designed to hide a warship inside a survey ship now finds new purpose hiding a command post inside a frigate.",,,
+,,,,,
+diable_brisk,SHIP,"A heavy duty frigate made to last, carrying an above average amount of heavy armor and bulk to carry it through long drawn out fights with enough firepower to fend off other frigates of its size.
+
+The Brisk is one of the newer ship designs produced by the Diable Avionics Corporation, a post-collapse design, the unusual shape and asymmetrical look compared to the previously seen frigates along with the weaker choice of armaments makes it stands out as the ""ugly duckling"" of the bunch, but any captain or officer stationed on a Brisk-class ship has been able to attest for the durability and reliability of the ship despite this.",,,
+,,,,,
+#Black Lotus Yards,,,,,
+diable_dustdevil,SHIP,"Designed as an attempt from the Defunct Black Lotus Yards, a subsidiary of the Diable Avionics corporation, to compete with the Astral-class carrier from the Tri-Tachyon corporation for the Domain, the Dust Devil-class carrier was going to be Black Lotus Yards' flagship product that would let them break into the wider military market of the Domain with their Wanzer mechs. However, the heavy emphasis on mechanized warfare was too out there for the Domain, leading them to pick the Astral over the Dust Devil and losing the bidding to Tri-Tachyon.
+
+The Dust Devil's signature teleportation is its most well known and flagship feature of the ship, a large built-in teleportation array that displayed the subsidiary's prowess with not only spatial manipulation but strikecraft doctrine, with the ability to deploy a large wave of strikecraft near a desired target, leaving little time for point-defense weaponry to react and shoot down any normally incoming fighters, especially for slower strikecraft who were prime targets.
+
+Yet, paired with this and more, the Dust Devil lost out against the Astral and was put on hold until after the Collapse, where it was restarted and deployed in combat in the Battle of Outer Terminus, where it performed exceptionally well.",,,
+diableavionics_coldfront,SHIP,"The Coldfront class was developed by the now Defunct Black Lotus Yards, a subsidiary of Diable Avionics, as a way to circumvent the Domain's restriction on the megacorporation's ability to develop military grade ships. Ostensibly an ""advanced survey ship,"" it incorporated the signature Magicbox Missile Launcher for self defence and comes equipped with excellent survey and electronic warfare systems. The most outstanding aspect of the Coldfront class is its modular hull that allows it to be one of the few smaller ships that can change between multiple ship systems.
+
+The appearance of the Coldfront is very deceptive, with limited weapon slots on an unimpressive size hull and armor. All of these helped it deceive the Domain technical inspectors. However, with slight modification, the Coldfront can serve as the vanguard of a Diable Avionics fleet. Ironically, after Diable Avionics went into hiding following the Collapse, most Coldfronts in circulation maintained their civilian spec, making them one of the more accessible frigates for the average starfaring captain.",,,
+diable_tornado,SHIP,"A old pre-collapse design, the Twister-class combat freighter was developed by the now Defunct Black Lotus Yards, a subsidiary of Diable Avionics, to be a large capital sized freighter like the Atlas-class but capable of defending itself with its respectable array of weapons and its Flux Redirection system, allowing it to take cruisers and some lightly armored capitals in a head to head brawl. However, time was not kind to the Twister, as it was eventually phased out of Diable Avionics' increasing heavy Wanzer doctrine in favor of cheaper, more agile freighter ships or even the Atlas, as the need for armed freighters on such a scale was dropping. At least, until the gates went silent.
+
+Eventually, due to the Collapse and the chaos spreading throughout the sector, the Twister was brought back into service as demand for its role rose once more, along with some light modernizing of the ship, equipping it with the signature Dampened Mounts now found on many of Diable's newer designs and a capital-grade salvage gantry after a large overhaul freed up a bunch of space. However, even with these modern upgrades, the Twister still finds itself at odds with a doctrine that has left it behind, as its lack of speed or bays to accommodate Wanzers leaves it struggling to be as successful as before in Diable Avionics fleets.
+
+Despite all these disadvantages, the Twister still finds itself successfully fending off heavy pirate ambushes that would leave even smaller combat freighters heavily damaged or destroyed and raided. Backed up with a good support fleet, it can even rarely serve as a very budget capital-size combat ship for some fleets.",,,
+,,,,,
+#Talon Dynamics Subsidary,,,,,
+diable_riptide,SHIP,"Designed by the Defunct Talon Dynamics Group, a subsidiary of the Diable Avionics Corporation, to excel in close combat, the Riptide-class is a feared sight on the battlefield for anyone engaging against the Diable Avionics Corporation with their large flux grids and powerful choice of armaments. Featuring enough hangar space to launch a respectable amount of fighters to support it or its allies in important battles.
+
+Unlike its sister the Storm, the Riptide focuses on close engagements and its larger choice of weaponry rather than enhancing the capabilities of the Wanzers it can deploy. While it hasn't seen mass production on the same scale or success as the Storm, due to the higher cost of production from its utilization of a Class-X Phase Grazer Core usually seen on the Maelstrom-class, it is because it utilizes said core that allows it to achieve such success and feared reputation.
+
+It is said that the Riptide was originally designed to be a cruiser size version of the Calm-class destroyer, but the engineers overdid it and couldn't go back to the planning stage after having spent a considerable amount of budget already. Rumors say it bears unusual similarities to a certain class of ship called the ""Scholar,"" but there's no evidence to support these claims.",,,
+diable_ashfall,SHIP,"A heavy cruiser featuring a fearsome array of weaponry, the Ashfall is a terrifying ship in part due to its namesake, having earned its name after it was attacked during a testing run by an overconfident pirate warlord. Despite still being a prototype at the time, the ship was able to fend off enough of the warlord's fleet due to its heavy armor and sizeable hull for the rest of its escort fleet to arrive and back it up and lead the assault on the warlord's flagship, a stolen Hegemony Fourteenth Battlegroup Onslaught-class battleship.
+
+The prototype was lost in the ambush, but not before crippling the warlord's fleet enough for the assault to succeed. When the Defunct Talon Dynamics Group, a subsidiary of the Diable Avionics Corporation, learned what happened, and that the warlord's flagship was a stolen Hegemony ship — one of the 14th Battlegroup's no less — the story was used for countless propaganda, as the defeat of such a vessel represented the ashes of a phoenix, with the Ashfall being what rose up.",,,
 ,,,,,
 # VERSANT,,,,,
 ,,,,,
@@ -156,6 +188,9 @@ diable_activeflare,WEAPON,"A Modified Active Flare Launcher, However it now can 
 diableavionics_itanolauncher_EX,WEAPON,"Frequently used on most Diable Avionic's products, these swarming missiles are designed as much to disrupt the defenses of the enemy as they are to deal some minor damage.
 
 These simple missiles rely on randomized target interception algorithms to confuse enemy point defenses: they assist the fleet's Wanzer wings in accomplishing their mission while being exposed to minimal return fire and they cover the approach of more dangerous ordnances. Furthermore they subtly enhance the fleet in every aspect, forcing the enemy to constantly keep their shield up at all times, limiting their maneuverability. While using a few of them might be considered a waste of resources, their strength rises sharply with numbers, and their virtually unlimited stock means they are a constant drain on the enemy for the whole battle duration.",,,
+diableavionics_magicboxPod,WEAPON,"A straightforward missile armed with a directed blast of fragmentation warheads, solely intended for high-speed munition interception. A moderate store of ready-to-fire missiles allows for the nullification of multiple threats in short successions.
+
+While research into the increasing the effectivness of the Magicbox missiles has continuted, the fruits of such labor on display of with the Magicbox pod, boasting 2 launchers and slightly more powerful missiles and range,etc. It still falls into the pitfalls of its smaller versions with regards to general wastefulness even in the best cases",,,
 ,,,,,
 #WEAPONS,,,,,
 ,,,,,
@@ -189,6 +224,14 @@ This Medium Variant of the Fearsome Weapon is used for long Rang support Ships, 
 diable_recson3,WEAPON,"One of the most iconic designs of the Diable Avionics Navy, a devastating dual Kinetic gun that rends most shields apart quickly at long range, and can even cleave through lightly armored targets at an alarming pace.
 
 Using the Mostro Cannon as a Test Bed, Corvid Engineering manage to Make a Large Version of the Rescon V, into the Recson X, tho instead of 4 Barrels, they Went with 2 barrels in alternate fire, setup to fire as if it was 4 Recson S's Firing in alternate fire.",,,
+diable_pulsar,WEAPON,"A twin-barrel kinetic weapon designed to deliver rapid bursts of heavy projectiles against enemy shields. Combining the concentrated impact of an Ion Beam-inspired weapon with burst-firing characteristics, the Pulsar Twin Lance offers reliable anti-shield performance at a reduced operational cost.
+
+Unlike its predecessors, the weapon no longer carries EMP capabilities, instead prioritizing dependable kinetic damage and consistent combat performance. Its overall performance relative to its cost is average, making it a practical but unexceptional choice for ships seeking reliable anti-shield firepower.",,,
+diable_Heatblastrifle,WEAPON,"A close-range ambush weapon that fires repurposed mine charges modified into compact shaped-charge projectiles. Rather than relying on conventional ammunition, the weapon uses stripped-down mine components, deliberately detonating their explosive payload upon impact to deliver devastating high-explosive damage at close range.
+
+The unconventional ammunition and volatile firing mechanism make the weapon extremely dangerous to operate, but provide exceptional destructive potential against targets caught within its effective engagement range.
+
+Designed for surprise attacks and close-quarters engagements, the HeatBlast Rifle sacrifices long-range effectiveness in favour of concentrated explosive power.",,,
 ,,,,,
 #EX SHIPS,,,,,
 ,,,,,
@@ -249,13 +292,20 @@ It is said that the Riptide was originally designed to be a cruiser size version
 ,,,,,
 diableavionics_driftcompact,SHIP_SYSTEM,"A failed capital class flicker core that only allows quick re-orient rather than full ship displacement, its been Minaturized and Enhanced and Tinted with Gold, still a Prototype.",Movement,"Rapidly reorients the ship in the desired bearing with a nudge in the velocity direction. Drains a small amount of flux, especially when the shields are down.",
 diableavionics_driftflagship,SHIP_SYSTEM,"A failed capital class flicker core that only allows quick re-orient rather than full ship displacement, its been Minaturized and Enhanced, still a Prototype.",Movement,"Rapidly reorients the ship in the desired bearing with a nudge in the velocity direction. Drains a small amount of flux, especially when the shields are down.",
-diableavionics_kaijudrive,SHIP_SYSTEM,Temporarily engages a primary burn on the system travel drive of the ship. Provides a massive speed boost for a fixed time. The System's Lock for Turning is removed and provides Shields with Invulnerability.,Movement,,The ship's top speed is increased by {{200}}.
+diableavionics_kaijudrive,SHIP_SYSTEM,"Engages a scaled-down burn-drive protocol, temporarily overriding the ship's travel drive for a massive speed boost. Turning lock is disengaged, weapon rate of fire is boosted, and shields are rendered invulnerable for the duration.
+A miniaturized adaptation of Corvid's classified overdrive protocol — smaller in scale, but no less feral.",Movement,,The ship's top speed is increased by {{200}}.
 diableavionics_kaijudrive2,SHIP_SYSTEM,"Temporarily engages a primary burn on the system travel drive of the ship. Provides a massive speed boost for a fixed time. The System's Lock for Turning is removed, Boost Weapon Rate of Fire and provides Shields with Invulnerability.
 Thanks to a Unknown Green Energy Source Discorvered after an Incident between Corvid and Diable, this Made this ShipSystem into a Kaiju of a Monster.",Movement,,The ship's top speed is increased by {{200}}.
 diable_damperwavecapital,SHIP_SYSTEM,A modified Damper Field that instead of a static aura protecting the hull generates a wave that pulls the entire ship in its wake allowing for seemingly impossible dodges in addition to its temporary protection. Can be used alot.,Movement,Generates a protective wave reducing incoming damage and propelling the ship in the desired direction.,
 diableavionics_fluxburst,SHIP_SYSTEM,"Briefly allows the ship to operate way beyond their standard limit, dramatically increasing fire-rate and weapon rotations.
 Thanks to Advancements in the Chieftain EX's Reactor, Corvid Engineering's Expertise Improved this Ship System into giving a small boost of Speed on top of a longer duration.
-however this gives a deep red tint to the thrusters and slightly overheats the ship's body during use. ",,,
+however this gives a deep red tint to the thrusters and slightly overheats the ship's body during use. ",Movement,,The ship's top speed is increased by {{200}}.
+diableavionics_fluxburst2,SHIP_SYSTEM,"Engages a scaled-down burn-drive protocol, temporarily overriding the ship's travel drive for a massive speed boost. Turning lock is disengaged, weapon rate of fire is boosted, and shields are rendered invulnerable for the duration.
+A miniaturized adaptation of Corvid's classified overdrive protocol — smaller in scale, but no less feral.",,,
+diableavionics_damperfield,SHIP_SYSTEM,A modified Damper Field that instead of a static aura protecting the hull generates a wave that pulls the entire ship in its wake allowing for seemingly impossible dodges in addition to its temporary protection. Holds many charges that slowly regenerate.,,,
+,,,,,
+diableavionics_damperwave2,SHIP_SYSTEM,A modified Damper Field that instead of a static aura protecting the hull generates a wave that pulls the entire ship in its wake allowing for seemingly impossible dodges in addition to its temporary protection. Holds many charges that slowly regenerate.,Drones ,Generates a protective wave reducing incoming damage and propelling the ship in the desired direction.,
+diableavionics_berserk2,SHIP_SYSTEM,"Briefly allows every systems to operate way beyond their standard limit, dramatically increasing firerate and weapon rotations.",Offensive,Dramatically increases the weapons rotation speed and fire-rate for a few seconds.,
 ,,,,,
 #Items,,,,,
 cer_ichip_cyan,RESOURCE,"a Custom AI core Imprinted with a Personality designed for Mundane Tasks, Altrough Comparable to a Gamma AI Core, with extra Bells and Whisles.",,,

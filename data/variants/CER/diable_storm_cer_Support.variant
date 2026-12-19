@@ -1,10 +1,11 @@
 {
     "displayName": "Support",
     "fluxCapacitors": 0,
-    "fluxVents": 9,
+    "fluxVents": 5,
     "goalVariant": true,
     "hullId": "diable_storm_cer",
     "hullMods": [
+        "corvid_sniperkit",
         "eccm",
     ],
     "permaMods": [],

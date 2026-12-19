@@ -1,0 +1,46 @@
+{
+    "displayName": "Standard",
+    "fluxCapacitors": 10,
+    "fluxVents": 9,
+    "goalVariant": true,
+    "hullId": "diable_coldfront_cer",
+    "hullMods": [
+        "auxiliarythrusters",
+        "fluxbreakers",
+        "fluxdistributor",
+        "hardened_subsystems",
+        "hardenedshieldemitter",
+        "missleracks",
+    ],
+    "permaMods": [],
+    "sMods": [],
+    "suppressedMods": [],
+    "variantId": "diable_coldfront_cer_Standard",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0004": "diableavionics_banishsmall",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "diable_srabbuiltin",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0002": "diable_microbuiltin",
+                "WS0003": "diable_microbuiltin",
+                "WS0005": "diable_microbuiltin",
+            }
+        },
+    ],
+    "wings": [],
+    "modules": [],
+}

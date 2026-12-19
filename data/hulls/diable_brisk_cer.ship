@@ -1,8 +1,8 @@
 {
-  "hullName": "Brisk(JG)",
+  "hullName": "Brisk(CER)",
   "hullId": "diable_brisk_cer",
   "hullSize": "FRIGATE",
-  "spriteName": "graphics/da/ships/diableavionics_brisk.png",
+  "spriteName": "graphics/jg/ships/diable_brisk_cer.png",
   "style": "DA_WANZER",
   "height": 116,
   "width": 79,

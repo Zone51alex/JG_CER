@@ -1,0 +1,73 @@
+{
+    "displayName": "Flagship",
+    "fluxCapacitors": 30,
+    "fluxVents": 17,
+    "goalVariant": true,
+    "hullId": "diable_superrime_EX",
+    "hullMods": [
+        "diable_selector_Reioi",
+        "eccm",
+    ],
+    "permaMods": [
+        "ML_skinSwap",
+    ],
+    "sMods": [],
+    "suppressedMods": [],
+    "variantId": "diable_superrime_EX_Flagship",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0012": "diableavionics_thrush",
+                "WS0013": "diableavionics_thrush",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "BUILTINA": "diable_reioibuiltin",
+                "BUILTINB": "diable_reioibuiltin",
+                "BUILTINC": "diable_reioibuiltin",
+                "BUILTIND": "diable_reioibuiltin",
+                "BUILTINE": "diable_reioibuiltin",
+                "BUILTINF": "diable_reioibuiltin",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "diableavionics_srab",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0014": "diableavionics_artassault",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0003": "diableavionics_ibis",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0005": "diableavionics_burchel",
+                "WS0004": "diableavionics_burchel",
+            }
+        },
+    ],
+    "wings": [
+        "diable_arbitratorZ_trush_wing",
+        "diable_arbitratorZ_trush_wing",
+    ],
+    "modules": [],
+}

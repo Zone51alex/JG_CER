@@ -1,10 +1,12 @@
 {
     "displayName": "Flagship",
-    "fluxCapacitors": 15,
-    "fluxVents": 22,
+    "fluxCapacitors": 26,
+    "fluxVents": 30,
     "goalVariant": true,
     "hullId": "diable_storm_EX",
     "hullMods": [
+        "hardenedshieldemitter",
+        "jg_salvagewingcon",
         "targetingunit",
     ],
     "permaMods": [],
@@ -14,32 +16,32 @@
     "weaponGroups": [
         {
             "autofire": false,
+            "mode": "ALTERNATING",
+            "weapons": {
+                "WS0005": "diableavionics_plover",
+                "WS0006": "diableavionics_plover",
+            }
+        },
+        {
+            "autofire": true,
             "mode": "LINKED",
             "weapons": {
                 "WS0010": "diableavionics_microcluster_left",
             }
         },
         {
-            "autofire": false,
-            "mode": "ALTERNATING",
+            "autofire": true,
+            "mode": "LINKED",
             "weapons": {
-                "WS0005": "diableavionics_banish",
-                "WS0006": "diableavionics_banish",
+                "WS0001": "diable_raycast",
             }
         },
         {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "diable_diurne",
-            }
-        },
-        {
-            "autofire": true,
-            "mode": "LINKED",
-            "weapons": {
-                "WS0003": "diableavionics_glaux",
-                "WS0004": "diableavionics_glaux",
+                "WS0003": "diableavionics_gravemg",
+                "WS0004": "diableavionics_gravemg",
             }
         },
         {
@@ -58,8 +60,8 @@
         },
     ],
     "wings": [
-        "diable_knight_wing",
-        "diable_knight_wing",
+        "diableavionics_hoar_wing",
+        "diableavionics_hoar_wing",
     ],
     "modules": [],
 }

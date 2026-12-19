@@ -1,10 +1,11 @@
 {
     "displayName": "Standard",
-    "fluxCapacitors": 6,
+    "fluxCapacitors": 18,
     "fluxVents": 50,
     "goalVariant": true,
     "hullId": "diable_chieftain_cer",
     "hullMods": [
+        "jg_salvagewingcon",
         "magazines",
         "stabilizedshieldemitter",
     ],
@@ -14,10 +15,11 @@
     "variantId": "diable_chieftain_cer_Standard",
     "weaponGroups": [
         {
-            "autofire": true,
+            "autofire": false,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "diableavionics_opfergv",
+                "WS0005": "diableavionics_artdeux",
+                "WS0004": "diableavionics_artdeux",
             }
         },
         {
@@ -33,8 +35,7 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0005": "diableavionics_artdeux",
-                "WS0004": "diableavionics_artdeux",
+                "WS0001": "diableavionics_opfergv",
             }
         },
         {
@@ -64,9 +65,6 @@
             }
         },
     ],
-    "wings": [
-        "diableavionics_avalanche_wing",
-        "diableavionics_avalanche_wing",
-    ],
+    "wings": [],
     "modules": [],
 }

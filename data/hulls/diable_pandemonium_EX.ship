@@ -2,7 +2,7 @@
   "hullName": "Pandemonium(EX)",
   "hullId": "diable_pandemonium_EX",
   "hullSize": "CAPITAL_SHIP",
-  "spriteName": "graphics/jg/ships/diableavionics_pandemonium.png",
+  "spriteName": "graphics/jg/ships/corvid_pandemoniumMK1.png",
   "style": "HIGH_TECH",
   "height": 610,
   "width": 356,
@@ -159,24 +159,6 @@
       "locations": [-132, -113]
     },
     {
-      "id": "WS0016",
-      "size": "SMALL",
-      "type": "HYBRID",
-      "mount": "TURRET",
-      "arc": 135,
-      "angle": -95,
-      "locations": [-3, -57]
-    },
-    {
-      "id": "WS0017",
-      "size": "SMALL",
-      "type": "HYBRID",
-      "mount": "TURRET",
-      "arc": 135,
-      "angle": 95,
-      "locations": [-3, 57]
-    },
-    {
       "id": "WS0018",
       "size": "SMALL",
       "type": "HYBRID",
@@ -195,40 +177,22 @@
       "locations": [49, -49]
     },
     {
-      "id": "WS0020",
-      "size": "SMALL",
-      "type": "HYBRID",
-      "mount": "TURRET",
-      "arc": 135,
-      "angle": 80,
-      "locations": [23, 53]
-    },
-    {
-      "id": "WS0021",
-      "size": "SMALL",
-      "type": "HYBRID",
-      "mount": "TURRET",
-      "arc": 135,
-      "angle": -80,
-      "locations": [23, -53]
-    },
-    {
       "id": "WS0022",
-      "size": "SMALL",
+      "size": "LARGE",
       "type": "UNIVERSAL",
       "mount": "TURRET",
-      "arc": 135,
-      "angle": -82.5,
-      "locations": [9, -44]
+      "arc": 160,
+      "angle": -60,
+      "locations": [6, -52]
     },
     {
       "id": "WS0023",
-      "size": "SMALL",
+      "size": "LARGE",
       "type": "UNIVERSAL",
       "mount": "TURRET",
-      "arc": 135,
-      "angle": 82.5,
-      "locations": [9, 44]
+      "arc": 160,
+      "angle": 60,
+      "locations": [6, 52]
     },
     {
       "id": "WS0030",
@@ -283,24 +247,6 @@
       "arc": 113,
       "angle": 40,
       "locations": [152, 28]
-    },
-    {
-      "id": "WS0024",
-      "size": "SMALL",
-      "type": "UNIVERSAL",
-      "mount": "TURRET",
-      "arc": 135,
-      "angle": -72,
-      "locations": [35, -40]
-    },
-    {
-      "id": "WS0025",
-      "size": "SMALL",
-      "type": "UNIVERSAL",
-      "mount": "TURRET",
-      "arc": 135,
-      "angle": 72,
-      "locations": [35, 40]
     },
     {
       "id": "LB 1",
@@ -426,7 +372,7 @@
     },
     {
       "location": [-210, 56.5],
-      "length": 20,
+      "length": 30,
       "width": 7,
       "angle": 180,
       "contrailSize": 7,
@@ -434,7 +380,7 @@
     },
     {
       "location": [-210, -56.5],
-      "length": 20,
+      "length": 30,
       "width": 7,
       "angle": -180,
       "contrailSize": 7,
@@ -442,7 +388,7 @@
     },
     {
       "location": [-211, 48.5],
-      "length": 20,
+      "length": 30,
       "width": 7,
       "angle": 180,
       "contrailSize": 7,
@@ -450,7 +396,7 @@
     },
     {
       "location": [-211, -48.5],
-      "length": 20,
+      "length": 30,
       "width": 7,
       "angle": -180,
       "contrailSize": 7,
@@ -458,7 +404,7 @@
     },
     {
       "location": [-209, 64.5],
-      "length": 20,
+      "length": 30,
       "width": 7,
       "angle": 180,
       "contrailSize": 7,
@@ -466,7 +412,7 @@
     },
     {
       "location": [-209, -64.5],
-      "length": 20,
+      "length": 30,
       "width": 7,
       "angle": -180,
       "contrailSize": 7,
@@ -474,7 +420,7 @@
     },
     {
       "location": [-252, 39.5],
-      "length": 10,
+      "length": 30,
       "width": 7,
       "angle": 180,
       "contrailSize": 7,
@@ -482,7 +428,7 @@
     },
     {
       "location": [-252, -39.5],
-      "length": 10,
+      "length": 30,
       "width": 7,
       "angle": -180,
       "contrailSize": 7,
@@ -490,7 +436,7 @@
     },
     {
       "location": [-254, 31.5],
-      "length": 10,
+      "length": 30,
       "width": 7,
       "angle": 180,
       "contrailSize": 7,
@@ -498,7 +444,7 @@
     },
     {
       "location": [-254, -31.5],
-      "length": 10,
+      "length": 30,
       "width": 7,
       "angle": -180,
       "contrailSize": 7,

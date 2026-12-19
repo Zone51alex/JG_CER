@@ -14,6 +14,15 @@
     "variantId": "diable_chieftain_Standard",
     "weaponGroups": [
         {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0014": "diableavionics_micromissile",
+                "WS0015": "diableavionics_micromissile",
+                "WS0016": "diableavionics_micromissile",
+            }
+        },
+        {
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
@@ -24,17 +33,8 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0014": "diableavionics_micromissile",
-                "WS0016": "diableavionics_micromissile",
-                "WS0015": "diableavionics_micromissile",
-            }
-        },
-        {
-            "autofire": true,
-            "mode": "LINKED",
-            "weapons": {
-                "WS0005": "diable_Heatblastrifle",
-                "WS0004": "diable_Heatblastrifle",
+                "WS0005": "diable_mostro2",
+                "WS0004": "diable_mostro2",
             }
         },
         {
@@ -51,8 +51,8 @@
                 "WS0012": "diableavionics_ibis",
                 "WS0023": "diableavionics_ibis",
                 "WS0022": "diableavionics_ibis",
-                "WS0024": "diableavionics_ibis",
                 "WS0013": "diableavionics_ibis",
+                "WS0024": "diableavionics_ibis",
                 "WS0010": "diableavionics_ibis",
                 "WS0009": "diableavionics_ibis",
             }

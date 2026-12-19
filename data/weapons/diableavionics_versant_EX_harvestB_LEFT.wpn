@@ -1,54 +1,47 @@
 {
   "id": "diableavionics_versant_EX_harvestB_LEFT",
-  "specClass": "beam",
+  "specClass": "projectile",
+  "projectileSpecId": "diableavionics_JetLagCarbine_shot",
   "type": "ENERGY",
   "size": "MEDIUM",
-  "beamEffect": "data.scripts.weapons.Diableavionics_virtuous_glauxEffect",
-  "collisionClass": "RAY",
-  "collisionClassByFighter": "RAY_FIGHTER",
-  "turretSprite": "graphics/jg/ships/jetlag/diableavionics_versant_gunLeft.png",
-  "hardpointSprite": "graphics/jg/ships/jetlag/diableavionics_versant_gunLeft.png",
-  "glowColor": [
-    232,
-    128,
-    35,
-    255
+  "displayArcRadius": 500,
+  "turretSprite": "graphics/jg/ships/jetlag/diableavionics_Goblin_sickleLeft.png",
+  "hardpointSprite": "graphics/jg/ships/jetlag/diableavionics_Goblin_sickleLeft.png",
+  "visualRecoil": 1.5,
+  "renderHints": [
+    RENDER_BARREL_BELOW
   ],
-  "hitGlowRadius": 0,
   "turretOffsets": [
-    35.5,
+    31.5,
     4
   ],
   "turretAngleOffsets": [
     0
   ],
   "hardpointOffsets": [
-    54.5,
+    50.5,
     4
   ],
   "hardpointAngleOffsets": [
     0
   ],
-  "beamFireOnlyOnFullCharge": true,
-  "fringeColor": [
-    250,
-    50,
-    200,
-    255
-  ],
-  "coreColor": [
-    255,
-    255,
-    200,
-    255
-  ],
-  "width": 50,
-  "textureType": WEAVE,
-  "textureScrollSpeed": 428,
-  "pixelsPerTexel": 5,
-  "pierceSet": [
-    PROJECTILE_FF,
-    PROJECTILE_NO_FF,
-    PROJECTILE_FIGHTER
-  ]
+  "barrelMode": "ALTERNATING",
+  "animationType": "MUZZLE_FLASH",
+  "interruptibleBurst": true,
+  "autocharge": true,
+  "muzzleFlashSpec": {
+    "length": 60,
+    "spread": 10,
+    "particleSizeMin": 15,
+    "particleSizeRange": 40,
+    "particleDuration": 0.1,
+    "particleCount": 15,
+    "particleColor": [
+      195,
+      150,
+      255,
+      255
+    ]
+  },
+  "fireSoundTwo": "diableavionics_virtuousBlaster_fire"
 }

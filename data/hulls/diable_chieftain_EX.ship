@@ -2,14 +2,14 @@
   "hullName": "Chieftain(EX)",
   "hullId": "diable_chieftain_EX",
   "hullSize": "CAPITAL_SHIP",
-  "spriteName": "graphics/jg/ships/diableavionics_chieftain_EX.png",
+  "spriteName": "graphics/jg/ships/corvid_chieftain_EX.png",
   "style": "HIGH_TECH",
-  "height": 386,
-  "width": 207,
-  "center": [71, 218],
-  "collisionRadius": 335.5,
+  "height": 391,
+  "width": 206,
+  "center": [89.5, 192],
+  "collisionRadius": 198.5,
   "shieldCenter": [0, 0],
-  "shieldRadius": 204.5,
+  "shieldRadius": 205.5,
   "viewOffset": 0,
   "builtInMods": [
     "EX_kaijuengines",
@@ -33,7 +33,7 @@
       "mount": "TURRET",
       "arc": 270,
       "angle": 0,
-      "locations": [-86, -25]
+      "locations": [-60, -5.5]
     },
     {
       "id": "WS0004",
@@ -42,7 +42,7 @@
       "mount": "TURRET",
       "arc": 225,
       "angle": -22.5,
-      "locations": [78, -19]
+      "locations": [104, 0.5]
     },
     {
       "id": "WS0005",
@@ -51,7 +51,7 @@
       "mount": "TURRET",
       "arc": 225,
       "angle": 22.5,
-      "locations": [32, -24]
+      "locations": [58, -4.5]
     },
     {
       "id": "WS0008",
@@ -60,7 +60,7 @@
       "mount": "TURRET",
       "arc": 0,
       "angle": 90,
-      "locations": [12, 6.5]
+      "locations": [38, 24.5]
     },
     {
       "id": "WS0009",
@@ -69,7 +69,7 @@
       "mount": "TURRET",
       "arc": 130,
       "angle": -75,
-      "locations": [-25, -52]
+      "locations": [1, -32.5]
     },
     {
       "id": "WS0010",
@@ -78,7 +78,7 @@
       "mount": "TURRET",
       "arc": 130,
       "angle": 75,
-      "locations": [-14, 5]
+      "locations": [12, 24.5]
     },
     {
       "id": "WS0012",
@@ -87,7 +87,7 @@
       "mount": "TURRET",
       "arc": 190,
       "angle": 90,
-      "locations": [-58, 29]
+      "locations": [-32, 48.5]
     },
     {
       "id": "WS0013",
@@ -96,7 +96,7 @@
       "mount": "TURRET",
       "arc": 190,
       "angle": -90,
-      "locations": [-103, -71]
+      "locations": [-77, -51.5]
     },
     {
       "id": "BUILTINA",
@@ -105,7 +105,7 @@
       "mount": "HARDPOINT",
       "arc": 5,
       "angle": 90,
-      "locations": [57, 7]
+      "locations": [83, 26.5]
     },
     {
       "id": "BUILTINB",
@@ -114,7 +114,7 @@
       "mount": "HARDPOINT",
       "arc": 5,
       "angle": 90,
-      "locations": [44, 7]
+      "locations": [70, 26.5]
     },
     {
       "id": "BUILTINC",
@@ -123,7 +123,7 @@
       "mount": "HARDPOINT",
       "arc": 5,
       "angle": 90,
-      "locations": [31, 7]
+      "locations": [57, 26.5]
     },
     {
       "id": "WS0022",
@@ -132,7 +132,7 @@
       "mount": "TURRET",
       "arc": 120,
       "angle": 0,
-      "locations": [124, -16]
+      "locations": [150, 3.5]
     },
     {
       "id": "WS0023",
@@ -141,7 +141,7 @@
       "mount": "TURRET",
       "arc": 190,
       "angle": 90,
-      "locations": [-165, 15]
+      "locations": [-139, 34.5]
     },
     {
       "id": "WS0024",
@@ -150,7 +150,7 @@
       "mount": "TURRET",
       "arc": 120,
       "angle": 0,
-      "locations": [106, -21]
+      "locations": [132, -1.5]
     },
     {
       "id": "WS0025",
@@ -160,14 +160,14 @@
       "arc": 360,
       "angle": 0,
       "locations": [
-        -126, -24,
-        -116, -24
+        -100, -5.5,
+        -90, -5.5
       ]
     }
   ],
   "engineSlots": [
     {
-      "location": [-161, -54.5],
+      "location": [-135, -35],
       "length": 30,
       "width": 7,
       "angle": 180,
@@ -175,7 +175,7 @@
       "style": "DiableAvionicsTrail"
     },
     {
-      "location": [-162, -46.5],
+      "location": [-136, -27],
       "length": 30,
       "width": 7,
       "angle": 180,
@@ -183,7 +183,7 @@
       "style": "DiableAvionicsTrail"
     },
     {
-      "location": [-163, -38.5],
+      "location": [-137, -19],
       "length": 30,
       "width": 7,
       "angle": 180,
@@ -191,7 +191,7 @@
       "style": "DiableAvionicsTrail"
     },
     {
-      "location": [-182, -6.5],
+      "location": [-156, 13],
       "length": 30,
       "width": 7,
       "angle": 180,
@@ -199,7 +199,7 @@
       "style": "DiableAvionicsTrail"
     },
     {
-      "location": [-181, -14.5],
+      "location": [-155, 5],
       "length": 30,
       "width": 7,
       "angle": 180,
@@ -207,7 +207,7 @@
       "style": "DiableAvionicsTrail"
     },
     {
-      "location": [-180, -22.5],
+      "location": [-154, -3],
       "length": 30,
       "width": 7,
       "angle": 180,
@@ -216,62 +216,62 @@
     }
   ],
   "bounds": [
-    54.5, -45,
-    18.5, -45,
-    14.5, -42.5,
-    6, -42.5,
-    -15, -61,
-    -41, -62.5,
-    -41, -68.5,
-    -64.5, -71,
-    -45.5, -75,
-    -43.5, -80,
-    -80.5, -79,
-    -94.5, -84,
-    -108.5, -74,
-    -154.5, -74,
-    -160.5, -68,
-    -177.5, -68,
-    -183.5, -60,
-    -158.5, -60,
-    -162.5, -32,
-    -177.5, -32,
-    -186.5, 5.5,
-    -217, 8,
-    -217.5, 17.5,
-    -193.5, 27,
-    -97.5, 27,
-    -78.5, 37,
-    -80.5, 51,
-    -63.5, 48,
-    -63.5, 37,
-    -41.5, 33.5,
-    -27.5, 28,
-    0, 27.5,
-    7.5, 13.5,
-    18, 13.5,
-    23, 7.5,
-    63, 7.5,
-    65, 10,
-    134, 10,
-    139.5, 14.5,
-    151, 14.5,
-    151.5, 30.5,
-    156.5, 34,
-    162, 31.5,
-    162, 16,
-    165.5, 9.5,
-    165.5, -5,
-    162, -9,
-    161.5, -35.5,
-    163.5, -37,
-    163.5, -77,
-    156.5, -81.5,
-    151, -77.5,
-    150.5, -59,
-    137, -56.5,
-    126.5, -49,
-    119, -42,
-    57, -42
+    80.5, -26.5,
+    44.5, -26.5,
+    40.5, -24,
+    32, -24,
+    11, -42.5,
+    -15, -44,
+    -15, -50,
+    -38.5, -52.5,
+    -16, -55.5,
+    -16, -62,
+    -43, -65.5,
+    -68.5, -65.5,
+    -82.5, -55.5,
+    -128.5, -55.5,
+    -134.5, -49.5,
+    -151.5, -49.5,
+    -157.5, -41.5,
+    -132.5, -41.5,
+    -136.5, -13.5,
+    -151.5, -13.5,
+    -160.5, 24,
+    -191, 26.5,
+    -191.5, 36,
+    -167.5, 45.5,
+    -71.5, 45.5,
+    -55, 57,
+    -55, 70.5,
+    -35.5, 70.5,
+    -36, 58.5,
+    -15.5, 52,
+    -1.5, 46.5,
+    26, 46,
+    33.5, 32,
+    44, 32,
+    49, 26,
+    89, 26,
+    91, 28.5,
+    160, 28.5,
+    165.5, 33,
+    177, 33,
+    177.5, 49,
+    182.5, 52.5,
+    188, 50,
+    188, 34.5,
+    191.5, 28,
+    191.5, 13.5,
+    188, 9.5,
+    187.5, -17,
+    190, -19.5,
+    190, -26.5,
+    178, -40.5,
+    166, -40.5,
+    162, -35.5,
+    139, -35.5,
+    139, -27.5,
+    145, -23.5,
+    83, -23.5
   ]
 }

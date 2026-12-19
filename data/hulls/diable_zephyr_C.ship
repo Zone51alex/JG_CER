@@ -3,7 +3,7 @@
     "hullId": "diable_zephyr_C",
     "hullSize": "FRIGATE",
     "style": "DA_WANZER",
-    "spriteName": "graphics/jg/ships/zephyr/diableavionics_zephyr_body.png",
+    "spriteName": "graphics/da/ships/zephyr/diableavionics_zephyr_body.png",
     "height": 35,
     "width": 26,
     "center": [

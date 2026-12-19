@@ -27,10 +27,10 @@
     "builtInWeapons": {
         "WS0001": "diableavionics_ravenhead",
         "WS0002": "diableavionics_ravenleft2",
-        "WS0003": "diableavionics_ravenright2",
-        "WS0004": "diable_crowtorso",
-        "WS0005": "diable_crowtorso",
-        "WS0006": "diableavionics_itanolauncher"
+        "WS0003": "diableavionics_ravenright3",
+        "WS0004": "diable_reioibuiltin",
+        "WS0005": "diable_reioibuiltin",
+        "WS0006": "diableavionics_itanolauncher_EX",
     },
     "builtInWings": [
         "diable_knight_wing"
@@ -56,7 +56,7 @@
             "arc": 70,
             "angle": 15,
             "locations": [
-                     0, 15.5
+                       0,     15.5
             ]
         },
         {
@@ -67,7 +67,7 @@
             "arc": 70,
             "angle": -15,
             "locations": [
-                       0, -15.5
+                       0,    -15.5
             ]
         },
         {
@@ -97,7 +97,7 @@
             "size": "SMALL",
             "type": "BUILT_IN",
             "mount": "TURRET",
-            "arc": 0,
+            "arc": 360,
             "angle": 0,
             "locations": [
                      -12,        0

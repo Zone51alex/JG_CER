@@ -66,7 +66,7 @@ $id == OT_a score:1000","AddText""The Planet is Dotted in so many Drydocks and H
 #END Onuo Market Dialogue,,,,,,
 #Cyan AI Add to fleet,,,,,,
 cer_cyanMarketComms,PlayerInitiatesComm,"$id == cer_cyanai
-!$globa.cer_ship_used","cer_IchipShipCommand
+!$global.cer_ship_used","cer_IchipShipCommand
 FireAll PopulateOptions","""A cyan-hulled vessel is attempting to contact you.""","0:cer_CyanjoinIntro:""Hello""",
 ,,,,,,
 ,,,,,,
@@ -83,8 +83,6 @@ cer_shipShow $cer_ship_ref","""Acknowledged. Awaiting integration authorization.
 1:cer_CyanjoinReject:""No""",
 cer_CyanjoinAccept,DialogOptionSelected,$option == cer_CyanjoinAccept ,"ShowPersonVisual
 cer_IchipAddToFleet
-$cer_cyan_available
-$cer_ship_used
 FireAll PopulateOptions","""Acknowledged. Initializing integration sequence.""",0:cutCommLink:Cut the comm link,
 cer_CyanjoinReject,DialogOptionSelected,$option == cer_CyanjoinReject,"ShowPersonVisual
 FireAll PopulateOptions",Understood. Maintaining current position.,,

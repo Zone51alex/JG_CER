@@ -89,6 +89,16 @@
             "diable_rime_m_cer_Advanced":1,
 			
 			"diableavionics_daze_AntiFighter":2,
+			
+			#better DA Variant Patrols
+			
+			"corvid_riptide_Assault":2,
+            "corvid_riptide_Standard":2,
+            "corvid_riptide_Support":2,
+			
+			"corvid_ashfall_Assault":2,
+            "corvid_ashfall_Beamer":2,
+            "corvid_ashfall_Support":2,        
 	},
 	"combatCapital":{
             "diable_chieftain_Standard":1,			
@@ -134,6 +144,11 @@
             "diable_storm_cer_Quick-Strike":2,	
             "diable_storm_cer_Assault":2,	
             "diable_storm_cer_Support":2,	
+			
+			#better DA Variant Patrols
+			"corvid_riptide_Assault":2,
+            "corvid_riptide_Standard":2,
+            "corvid_riptide_Support":2,
 	},
 	"carrierLarge":{
             
@@ -143,9 +158,17 @@
 	# phase ships
 	"phaseSmall":{
 			"diable_brisk_Energy":2,
+			
+			#better DA Variant Patrols
+			"corvid_brisk_Standard":2,
+			"corvid_brisk_Escort":2,
+			"corvid_brisk_Support":2,
 	},
 	"phaseMedium":{
-		
+		#better DA Variant Patrols
+			"diableavionics_coanda_standard":4,
+            "diableavionics_coanda_assault":2,
+            "diableavionics_coanda_support":4,
 		
 	},
 	"phaseLarge":{

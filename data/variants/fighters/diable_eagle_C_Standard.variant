@@ -28,8 +28,8 @@
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0005": "diable_crowtorso",
-                "WS0004": "diable_crowtorso",
+                "WS0005": "diable_reioibuiltin",
+                "WS0004": "diable_reioibuiltin",
             }
         },
         {
@@ -43,7 +43,7 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0003": "diableavionics_ravenright2",
+                "WS0003": "diableavionics_ravenright3",
             }
         },
         {

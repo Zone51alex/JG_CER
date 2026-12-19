@@ -1,7 +1,7 @@
 {
     "displayName": "Flagship",
     "fluxCapacitors": 10,
-    "fluxVents": 8,
+    "fluxVents": 6,
     "goalVariant": true,
     "hullId": "diable_goblin_EX",
     "hullMods": [

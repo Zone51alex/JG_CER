@@ -1,6 +1,6 @@
 {
     "displayName": "Support",
-    "fluxCapacitors": 3,
+    "fluxCapacitors": 13,
     "fluxVents": 20,
     "goalVariant": true,
     "hullId": "diable_burst",
@@ -24,7 +24,7 @@
             "autofire": false,
             "mode": "LINKED",
             "weapons": {
-                "WS0006": "diable_microreioi",
+                "WS0006": "diableavionics_microcluster",
             }
         },
         {
@@ -45,7 +45,7 @@
         },
     ],
     "wings": [
-        "diableavionics_warlust_wing",
+        "diable_arbitratorX_wing",
     ],
     "modules": [],
 }

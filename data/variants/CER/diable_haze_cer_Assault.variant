@@ -5,7 +5,7 @@
     "goalVariant": true,
     "hullId": "diable_haze_cer",
     "hullMods": [
-        "diable_selector_Micro",
+        "diable_selector_Magicbox",
         "fluxdistributor",
         "heavyarmor",
         "targetingunit",
@@ -19,26 +19,16 @@
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0005": "diableavionics_plover",
-                "WS0006": "diableavionics_plover",
+                "WS0008": "diableavionics_banishsmall",
+                "WS0009": "diableavionics_banishsmall",
             }
         },
         {
             "autofire": false,
-            "mode": "ALTERNATING",
-            "weapons": {
-                "WS0008": "diableavionics_nocturneDEM_small",
-                "WS0009": "diableavionics_nocturneDEM_small",
-            }
-        },
-        {
-            "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "BUILTIN_A": "diable_microbuiltin",
-                "BUILTIN_B": "diable_microbuiltin",
-                "BUILTIN_C": "diable_microbuiltin",
-                "BUILTIN_D": "diable_microbuiltin",
+                "WS0005": "diableavionics_plover",
+                "WS0006": "diableavionics_plover",
             }
         },
         {
@@ -60,8 +50,18 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0003": "diable_mostro2",
-                "WS0004": "diable_mostro2",
+                "WS0003": "diable_Heatblastrifle",
+                "WS0004": "diable_Heatblastrifle",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "BUILTIN_A": "diable_magicboxbuiltin",
+                "BUILTIN_C": "diable_magicboxbuiltin",
+                "BUILTIN_B": "diable_magicboxbuiltin",
+                "BUILTIN_D": "diable_magicboxbuiltin",
             }
         },
         {

@@ -1,13 +1,13 @@
 {
     "displayName": "Flagship",
-    "fluxCapacitors": 16,
-    "fluxVents": 50,
+    "fluxCapacitors": 23,
+    "fluxVents": 30,
     "goalVariant": true,
     "hullId": "diable_pandemonium_EX",
     "hullMods": [
         "hardenedshieldemitter",
-        "magazines",
         "stabilizedshieldemitter",
+        "turretgyros",
     ],
     "permaMods": [],
     "sMods": [],
@@ -18,24 +18,14 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0005": "diable_Heatblastrifle",
-                "WS0006": "diable_Heatblastrifle",
-                "WS0007": "diable_Heatblastrifle",
-                "WS0008": "diable_Heatblastrifle",
-                "WS0034": "diable_Heatblastrifle",
-                "WS0035": "diable_Heatblastrifle",
+                "WS0023": "diable_recson3",
+                "WS0022": "diable_recson3",
+                "WS0003": "diable_recson3",
+                "WS0004": "diable_recson3",
             }
         },
         {
-            "autofire": true,
-            "mode": "LINKED",
-            "weapons": {
-                "WS0003": "diableavionics_opfergv",
-                "WS0004": "diableavionics_opfergv",
-            }
-        },
-        {
-            "autofire": true,
+            "autofire": false,
             "mode": "LINKED",
             "weapons": {
                 "WS0001": "diableavionics_microarrayM",
@@ -46,10 +36,22 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0022": "diableavionics_magicbox",
-                "WS0023": "diableavionics_magicbox",
-                "WS0024": "diableavionics_magicbox",
-                "WS0025": "diableavionics_magicbox",
+                "WS0034": "diable_mostro2",
+                "WS0035": "diable_mostro2",
+                "WS0008": "diable_mostro2",
+                "WS0005": "diable_mostro2",
+                "WS0007": "diable_mostro2",
+                "WS0006": "diable_mostro2",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0019": "diableavionics_ibis",
+                "WS0015": "diableavionics_ibis",
+                "WS0018": "diableavionics_ibis",
+                "WS0014": "diableavionics_ibis",
             }
         },
         {
@@ -57,27 +59,11 @@
             "mode": "LINKED",
             "weapons": {
                 "WS0012": "diableavionics_burchel",
+                "WS0033": "diableavionics_burchel",
                 "WS0013": "diableavionics_burchel",
                 "WS0030": "diableavionics_burchel",
-                "WS0031": "diableavionics_burchel",
                 "WS0032": "diableavionics_burchel",
-                "WS0033": "diableavionics_burchel",
-            }
-        },
-        {
-            "autofire": true,
-            "mode": "LINKED",
-            "weapons": {
-                "WS0009": "diableavionics_raptor",
-                "WS0010": "diableavionics_raptor",
-                "WS0014": "diableavionics_ibis",
-                "WS0015": "diableavionics_ibis",
-                "WS0016": "diableavionics_ibis",
-                "WS0017": "diableavionics_ibis",
-                "WS0018": "diableavionics_ibis",
-                "WS0019": "diableavionics_ibis",
-                "WS0020": "diableavionics_ibis",
-                "WS0021": "diableavionics_ibis",
+                "WS0031": "diableavionics_burchel",
             }
         },
         {
@@ -85,6 +71,8 @@
             "mode": "LINKED",
             "weapons": {
                 "WS0011": "diableavionics_lazyhorn",
+                "WS0010": "diableavionics_lazyhorn",
+                "WS0009": "diableavionics_lazyhorn",
             }
         },
     ],

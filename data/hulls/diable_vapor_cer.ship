@@ -2,7 +2,7 @@
   "hullName": "Vapor",
   "hullId": "diable_vapor_cer",
   "hullSize": "FRIGATE",
-  "spriteName": "graphics/jg/ships/diableavionics_vapor2.png",
+  "spriteName": "graphics/jg/ships/diableavionics_vapor.png",
   "style": "HIGH_TECH",
   "height": 115,
   "width": 76,

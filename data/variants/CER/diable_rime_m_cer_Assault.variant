@@ -5,7 +5,7 @@
     "goalVariant": true,
     "hullId": "diable_rime_m_cer",
     "hullMods": [
-        "diableavionics_sniperkit",
+        "corvid_sniperkit",
     ],
     "permaMods": [],
     "sMods": [],

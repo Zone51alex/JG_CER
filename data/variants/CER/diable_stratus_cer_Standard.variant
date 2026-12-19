@@ -1,7 +1,7 @@
 {
     "displayName": "Standard",
-    "fluxCapacitors": 15,
-    "fluxVents": 9,
+    "fluxCapacitors": 10,
+    "fluxVents": 18,
     "goalVariant": true,
     "hullId": "diable_stratus_cer",
     "hullMods": [

@@ -6,3 +6,6 @@ diableavionics_urn2_shot,diableavionics_urn2_shot,base_trail_smooth,10,0.1,0.25,
 diableavionics_roaring_shot,diableavionics_roaring_shot,base_trail_smooth,20,0.05,0.05,0.5,6,12,"[155,155,100]","[75,75,50]",0.15,128,0,10,0,1,TRUE,FALSE,TRUE,100,50,0.2,0,30,0,TRUE,TRUE
 diableavionics_starlight_shot,diableavionics_starlight_shot,base_trail_aura,20,0.05,0.1,0.4,16,16,"[50,150,225]","[50,75,100]",0.5,128,0,15,0,0.2,FALSE,FALSE,TRUE,25,0,0.2,0,0,180,TRUE,FALSE
 diableavionics_heatblast_shot,diableavionics_heatblast_shot,base_trail_smooth,10,0.05,0.05,1.5,6,18,"[255,155,125]","[75,50,50]",0.5,128,0,10,0,1,TRUE,FALSE,TRUE,100,0,0.2,0,0,60,TRUE,TRUE
+diableavionics_JetLagCarbine_shotA,diableavionics_JetLagCarbine_shot,base_trail_contrail,20,0,0,0.2,5,50,"[75,200,75]","[30,50,10]",1,128,0,25,2,1,FALSE,FALSE,TRUE,0,0,0,180,0,0,FALSE,TRUE
+diableavionics_JetLagCarbine_shotB,diableavionics_JetLagCarbine_shot,base_trail_smooth,10,0.05,0.1,0.15,15,5,"[100,200,175]","[50,200,0]",0.5,128,0,0,0,1,TRUE,FALSE,TRUE,100,0,0.2,180,0,90,TRUE,TRUE
+#diableavionics_JetLagCarbine_shotC,diableavionics_JetLagCarbine_shot,base_trail_smooth,20,0.05,0.1,0.75,10,30,"[75,200,75]","[50,200,0]",0.33,128,0,0,0,1,FALSE,FALSE,FALSE,0,0,0,180,0,0,TRUE,TRUE

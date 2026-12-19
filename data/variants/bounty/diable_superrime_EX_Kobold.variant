@@ -1,0 +1,82 @@
+{
+    "displayName": "Kobold",
+    "fluxCapacitors": 17,
+    "fluxVents": 30,
+    "goalVariant": true,
+    "hullId": "diable_superrime_EX",
+    "hullMods": [
+        "diable_selector_Reioi",
+        "hardenedshieldemitter",
+        "jg_salvagewingcon",
+    ],
+    "permaMods": [
+        "ML_skinSwap",
+        "eccm",
+        "heavyarmor",
+        "reinforcedhull",
+        "sc_skill_controller",
+    ],
+    "sMods": [
+        "eccm",
+        "heavyarmor",
+        "reinforcedhull",
+    ],
+    "suppressedMods": [],
+    "variantId": "diable_superrime_EX_Kobold",
+    "weaponGroups": [
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "BUILTINF": "diable_reioibuiltin",
+                "BUILTINE": "diable_reioibuiltin",
+                "BUILTIND": "diable_reioibuiltin",
+                "BUILTINC": "diable_reioibuiltin",
+                "BUILTINB": "diable_reioibuiltin",
+                "BUILTINA": "diable_reioibuiltin",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0012": "diableavionics_thrush",
+                "WS0013": "diableavionics_thrush",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0014": "diableavionics_artassault",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0003": "diableavionics_ibis",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0005": "diableavionics_burchel",
+                "WS0004": "diableavionics_burchel",
+            }
+        },
+        {
+            "autofire": false,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "diableavionics_srab",
+            }
+        },
+    ],
+    "wings": [
+        "diable_arbitratorZ_trush_wing",
+        "diable_arbitratorZ_trush_wing",
+    ],
+    "modules": [],
+}

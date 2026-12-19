@@ -1,12 +1,11 @@
 {
     "displayName": "Assault",
     "fluxCapacitors": 15,
-    "fluxVents": 16,
+    "fluxVents": 18,
     "goalVariant": true,
     "hullId": "diable_storm_cer",
     "hullMods": [
-        "hardenedshieldemitter",
-        "jg_salvagewingcon",
+        "advancedoptics",
     ],
     "permaMods": [],
     "sMods": [],
@@ -14,11 +13,10 @@
     "variantId": "diable_storm_cer_Assault",
     "weaponGroups": [
         {
-            "autofire": false,
-            "mode": "ALTERNATING",
+            "autofire": true,
+            "mode": "LINKED",
             "weapons": {
-                "WS0005": "diableavionics_plover",
-                "WS0006": "diableavionics_plover",
+                "WS0001": "diableavionics_state",
             }
         },
         {
@@ -26,13 +24,6 @@
             "mode": "LINKED",
             "weapons": {
                 "WS0010": "diableavionics_microcluster_left",
-            }
-        },
-        {
-            "autofire": true,
-            "mode": "LINKED",
-            "weapons": {
-                "WS0001": "diableavionics_state",
             }
         },
         {
@@ -48,6 +39,8 @@
             "mode": "LINKED",
             "weapons": {
                 "BUILTINA": "diableavionics_magicboxPodBI",
+                "WS0005": "diableavionics_magicboxPod",
+                "WS0006": "diableavionics_magicboxPod",
             }
         },
         {

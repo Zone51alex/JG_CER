@@ -2,7 +2,7 @@
   "hullName": "Coanda(JG)",
   "hullId": "diable_coanda_cer",
   "hullSize": "DESTROYER",
-  "spriteName": "graphics/da/ships/diableavionics_coanda.png",
+  "spriteName": "graphics/jg/ships/diable_coanda.png",
   "style": "HIGH_TECH",
   "height": 220,
   "width": 102,

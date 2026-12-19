@@ -34,7 +34,7 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "diableavionics_glowfang",
+                "WS0001": "diable_glownail",
             }
         },
         {

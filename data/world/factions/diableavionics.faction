@@ -14,6 +14,10 @@
          "diable_raven_C":1,
 		 "diable_valiant_C":1,
 		 "diable_zephyr_C":1,
+		 
+		 "diable_brisk":0.75,
+            "diable_ashfall":0.75,
+            "diable_riptide":0.75,
         },
     },
 
@@ -24,6 +28,10 @@
 		"diable_raven_C",
 		"diable_valiant_C",
 		"diable_zephyr_C",
+		
+		"diable_brisk",
+            "diable_ashfall",
+            "diable_riptide",
         ],
     },
 
@@ -33,6 +41,10 @@
 		"diable_raven_C",
 		"diable_valiant_C",
 		"diable_zephyr_C",
+		
+		"diable_brisk",
+            "diable_ashfall",
+            "diable_riptide",
         ],
     },
 
@@ -43,13 +55,18 @@
 		"diable_raven_C",
 		"diable_valiant_C",
 		"diable_zephyr_C",
+		
+		"diable_brisk",
+            "diable_riptide",
+            "diable_ashfall",
         ],
     },
 
     "knownFighters":{
         "tags":[
             
-			"diable_jg_bp"
+			"diable_jg_bp",
+			"diable_wanzer_bp"
             ],
         "fighters":[
             
@@ -58,13 +75,15 @@
 
     "knownWeapons":{
         "tags":[
-			"diable_cer_bp"
+			"diable_cer_bp",
+			"diable_wanzer_bp"
             ],
         "weapons":[
 			"diable_diurne",
 			"diable_urn2",
 			"diable_urn",
 			"diable_pulsar",
+			"diableavionics_magicboxPod",
         ],
     },
 	

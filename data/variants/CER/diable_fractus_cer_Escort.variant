@@ -1,6 +1,6 @@
 {
     "displayName": "Escort",
-    "fluxCapacitors": 7,
+    "fluxCapacitors": 3,
     "fluxVents": 8,
     "goalVariant": true,
     "hullId": "diable_fractus_cer",
@@ -18,8 +18,8 @@
             }
         },
         {
-            "autofire": true,
-            "mode": "LINKED",
+            "autofire": false,
+            "mode": "ALTERNATING",
             "weapons": {
                 "WS0001": "diableavionics_micromissile",
                 "WS0006": "diableavionics_micromissile",
@@ -35,8 +35,8 @@
         },
     ],
     "wings": [
-        "diableavionics_hoar_wing",
-        "diableavionics_hoar_wing",
+        "diable_arbitratorX_magic_wing",
+        "diable_arbitratorX_magic_wing",
     ],
     "modules": [],
 }

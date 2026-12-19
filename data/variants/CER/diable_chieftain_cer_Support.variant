@@ -7,19 +7,13 @@
     "hullMods": [
         "eccm",
         "fluxdistributor",
+        "jg_salvagewingcon",
     ],
     "permaMods": [],
     "sMods": [],
     "suppressedMods": [],
     "variantId": "diable_chieftain_cer_Support",
     "weaponGroups": [
-        {
-            "autofire": true,
-            "mode": "LINKED",
-            "weapons": {
-                "WS0001": "diableavionics_uhlan",
-            }
-        },
         {
             "autofire": false,
             "mode": "LINKED",
@@ -33,8 +27,15 @@
             "mode": "LINKED",
             "weapons": {
                 "WS0014": "diableavionics_micromissile",
-                "WS0015": "diableavionics_micromissile",
                 "WS0016": "diableavionics_micromissile",
+                "WS0015": "diableavionics_micromissile",
+            }
+        },
+        {
+            "autofire": true,
+            "mode": "LINKED",
+            "weapons": {
+                "WS0001": "diableavionics_uhlan",
             }
         },
         {
@@ -58,9 +59,6 @@
             }
         },
     ],
-    "wings": [
-        "diable_arbitratorZ_banish_wing",
-        "diable_arbitratorZ_banish_wing",
-    ],
+    "wings": [],
     "modules": [],
 }

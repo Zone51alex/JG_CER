@@ -1,7 +1,7 @@
 {
     "displayName": "Support",
-    "fluxCapacitors": 3,
-    "fluxVents": 17,
+    "fluxCapacitors": 6,
+    "fluxVents": 20,
     "goalVariant": true,
     "hullId": "diable_miniGust_cer",
     "hullMods": [
@@ -16,8 +16,8 @@
             "autofire": false,
             "mode": "ALTERNATING",
             "weapons": {
-                "WS0007": "diable_reioibox",
                 "WS0008": "diable_reioibox",
+                "WS0007": "diable_reioibox",
             }
         },
         {
@@ -52,7 +52,7 @@
         },
     ],
     "wings": [
-        "diableavionics_arbitratorZ_wing",
+        "diable_arbitratorX_wing",
     ],
     "modules": [],
 }

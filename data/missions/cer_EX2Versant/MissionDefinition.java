@@ -25,7 +25,7 @@ public class MissionDefinition implements MissionDefinitionPlugin {
 		
 		// These show up as items in the bulleted list under 
 		// "Tactical Objectives" on the mission detail screen
-		api.addBriefingItem("The CESN Gold Ship Must Survive.");
+		api.addBriefingItem("The CESN Starlight Must Survive.");
 		api.addBriefingItem("The CESN Gold Ship is Handling Command of the fleet, just Pilot the Starlight.");
 		
 		// Set up the player's fleet.
@@ -33,20 +33,20 @@ public class MissionDefinition implements MissionDefinitionPlugin {
 		
 				//Standard Ships
 				api.addToFleet(FleetSide.PLAYER, "diable_storm_EX_Flagship", FleetMemberType.SHIP,"CESN Gold Ship", false);
-				api.addToFleet(FleetSide.PLAYER, "diable_calm_EX_Flagship", FleetMemberType.SHIP,"CESN Railjack", true);
-				api.addToFleet(FleetSide.PLAYER, "diable_versant_EX_Flagship", FleetMemberType.SHIP,"CESN Starlight", false);
+				api.addToFleet(FleetSide.PLAYER, "diable_calm_EX_Flagship", FleetMemberType.SHIP,"CESN Railjack", false);
+				api.addToFleet(FleetSide.PLAYER, "diable_versant_EX_Flagship", FleetMemberType.SHIP,"CESN Starlight", true);
 				api.addToFleet(FleetSide.PLAYER, "diable_goblin_EX_Flagship", FleetMemberType.SHIP,"CESN Goblin", false);
 				api.addToFleet(FleetSide.PLAYER, "diable_vapor_EX_Flagship", FleetMemberType.SHIP,"CESN Arise", false);
 				api.addToFleet(FleetSide.PLAYER, "diable_vapor_cer_Close_Quarter", FleetMemberType.SHIP, false);
                 api.addToFleet(FleetSide.PLAYER, "diable_vapor_cer_Attack", FleetMemberType.SHIP, false);
                 api.addToFleet(FleetSide.PLAYER, "diable_vapor_cer_Attack", FleetMemberType.SHIP, false);
-				api.addToFleet(FleetSide.PLAYER, "diable_stratus_cer_Standard", FleetMemberType.SHIP, false);
-				api.addToFleet(FleetSide.PLAYER, "diable_stratus_cer_Standard", FleetMemberType.SHIP, false);
+				api.addToFleet(FleetSide.PLAYER, "diable_calm_cer_Support", FleetMemberType.SHIP, false);
+				api.addToFleet(FleetSide.PLAYER, "diable_calm_cer_Support", FleetMemberType.SHIP, false);
   
 		// Mark both ships as essential - losing either one results
 		// in mission failure. Could also be set on an enemy ship,
 		// in which case destroying it would result in a win.
-		api.defeatOnShipLoss("CESN Railjack");
+		api.defeatOnShipLoss("CESN Starlight");
 		
 		// Set up the enemy fleet.
 		//api.addToFleet(FleetSide.ENEMY, "eagle_Assault", FleetMemberType.SHIP, false);		

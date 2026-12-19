@@ -1,11 +1,11 @@
 {
     "displayName": "Missile",
-    "fluxCapacitors": 24,
-    "fluxVents": 25,
+    "fluxCapacitors": 27,
+    "fluxVents": 30,
     "goalVariant": true,
     "hullId": "diable_gust_cer",
     "hullMods": [
-        "diableavionics_sniperkit",
+        "frontemitter",
         "targetingunit",
     ],
     "permaMods": [],
@@ -15,7 +15,7 @@
     "weaponGroups": [
         {
             "autofire": false,
-            "mode": "ALTERNATING",
+            "mode": "LINKED",
             "weapons": {
                 "WS0003": "diable_reioibox",
                 "WS0005": "diable_reioibox",
@@ -52,7 +52,7 @@
         },
     ],
     "wings": [
-        "diableavionics_warlust_wing",
+        "diable_arbitratorX_wing",
     ],
     "modules": [],
 }

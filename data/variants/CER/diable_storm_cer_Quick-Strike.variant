@@ -1,12 +1,10 @@
 {
     "displayName": "Quick-Strike",
-    "fluxCapacitors": 5,
-    "fluxVents": 26,
+    "fluxCapacitors": 15,
+    "fluxVents": 16,
     "goalVariant": true,
     "hullId": "diable_storm_cer",
-    "hullMods": [
-        "diableavionics_sniperkit",
-    ],
+    "hullMods": [],
     "permaMods": [],
     "sMods": [],
     "suppressedMods": [],
@@ -31,15 +29,15 @@
             "autofire": true,
             "mode": "LINKED",
             "weapons": {
-                "WS0001": "diableavionics_gravemg",
+                "WS0001": "diableavionics_glaux",
             }
         },
         {
             "autofire": true,
-            "mode": "ALTERNATING",
+            "mode": "LINKED",
             "weapons": {
-                "WS0003": "diable_mostro2",
-                "WS0004": "diable_mostro2",
+                "WS0003": "diableavionics_artdeux",
+                "WS0004": "diableavionics_artdeux",
             }
         },
         {
@@ -58,8 +56,8 @@
         },
     ],
     "wings": [
-        "diableavionics_warlust_wing",
-        "diableavionics_warlust_wing",
+        "diableavionics_avalanche_wing",
+        "diableavionics_avalanche_wing",
     ],
     "modules": [],
 }

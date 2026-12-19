@@ -31,21 +31,23 @@ public class MissionDefinition implements MissionDefinitionPlugin {
 		// files in data/variants and data/variants/fighters
 				//EX Ships
 				if(Global.getSettings().isDevMode()){
+					}
                 api.addToFleet(FleetSide.PLAYER, "diable_pandemonium_EX_Flagship", FleetMemberType.SHIP,"CESN Flying Dutchman", false);
                 api.addToFleet(FleetSide.PLAYER, "diable_chieftain_EX_Flagship", FleetMemberType.SHIP,"CESN Black Pearl", false);
-                api.addToFleet(FleetSide.PLAYER, "diable_storm_EX_Flagship", FleetMemberType.SHIP,"CESN Gold Ship", false);
+                api.addToFleet(FleetSide.PLAYER, "diable_storm_EX_Flagship", FleetMemberType.SHIP,"CESN Revengence", false);
 				api.addToFleet(FleetSide.PLAYER, "diable_daze_EX_Flagship", FleetMemberType.SHIP,"CESN Merkava", false);
 				api.addToFleet(FleetSide.PLAYER, "diable_haze_EX_Standard", FleetMemberType.SHIP,"CESN Crash Out", false);
 				api.addToFleet(FleetSide.PLAYER, "diable_gust_EX_Flagship", FleetMemberType.SHIP,"CESN Marauder", true);				
-                api.addToFleet(FleetSide.PLAYER, "diable_gust_EX2_Flagship", FleetMemberType.SHIP,"CESN Khrizantema", false);	            
-                api.addToFleet(FleetSide.PLAYER, "diable_riptide_EX_Flagship", FleetMemberType.SHIP,"IDSS Starbound", false);	           
+                api.addToFleet(FleetSide.PLAYER, "diable_gust_EX2_Flagship", FleetMemberType.SHIP,"CESN Khrizantema", false);	           
+                api.addToFleet(FleetSide.PLAYER, "diable_riptide_EX_Flagship", FleetMemberType.SHIP,"IDSS Starbound", false);
+				api.addToFleet(FleetSide.PLAYER, "diable_superrime_EX_Flagship", FleetMemberType.SHIP,"CESN Hellzone", false);			
                 api.addToFleet(FleetSide.PLAYER, "diable_calm_EX_Flagship", FleetMemberType.SHIP,"CESN Railjack", false);				
 				api.addToFleet(FleetSide.PLAYER, "diable_vapor_EX_Flagship", FleetMemberType.SHIP,"CESN Arise", false);
 				api.addToFleet(FleetSide.PLAYER, "diable_versant_EX_Flagship", FleetMemberType.SHIP,"CESN Starlight", false);
 				api.addToFleet(FleetSide.PLAYER, "diable_goblin_EX_Flagship", FleetMemberType.SHIP,"CESN Goblin", false);
 				
 				
-				}
+				
 				//Standard Ships
 				api.addToFleet(FleetSide.PLAYER, "diable_chieftain_cer_Standard", FleetMemberType.SHIP,"CESN Valkyrie", true);
 				api.addToFleet(FleetSide.PLAYER, "diable_chieftain_Standard", FleetMemberType.SHIP, false);
@@ -53,6 +55,7 @@ public class MissionDefinition implements MissionDefinitionPlugin {
 				api.addToFleet(FleetSide.PLAYER, "diable_daze_cer_Standard", FleetMemberType.SHIP, false);
 				api.addToFleet(FleetSide.PLAYER, "diable_haze_cer_Standard", FleetMemberType.SHIP, false);
 				api.addToFleet(FleetSide.PLAYER, "diable_storm_cer_Standard", FleetMemberType.SHIP, false);
+				api.addToFleet(FleetSide.PLAYER, "diable_storm2_cer_Standard", FleetMemberType.SHIP, false);
                 api.addToFleet(FleetSide.PLAYER, "diable_fractalus_Assault", FleetMemberType.SHIP, false);
 				api.addToFleet(FleetSide.PLAYER, "diable_rime_m_cer_Advanced", FleetMemberType.SHIP, false);
 				api.addToFleet(FleetSide.PLAYER, "diable_miniGust_cer_Support", FleetMemberType.SHIP, false);
@@ -60,15 +63,16 @@ public class MissionDefinition implements MissionDefinitionPlugin {
                 api.addToFleet(FleetSide.PLAYER, "diable_burst_Standard", FleetMemberType.SHIP,"CESN Burst", false);
 				api.addToFleet(FleetSide.PLAYER, "diable_stratus_cer_Standard", FleetMemberType.SHIP, false);
 				api.addToFleet(FleetSide.PLAYER, "diable_calm_cer_Standard", FleetMemberType.SHIP, false);
+				api.addToFleet(FleetSide.PLAYER, "diable_coanda_cer_Energy", FleetMemberType.SHIP, false);
 				api.addToFleet(FleetSide.PLAYER, "diable_versant_cer_Standard", FleetMemberType.SHIP, false);
 				api.addToFleet(FleetSide.PLAYER, "diable_vapor_cer_Close_Quarter", FleetMemberType.SHIP, false);
+				api.addToFleet(FleetSide.PLAYER, "diable_coldfront_cer_Standard", FleetMemberType.SHIP,"CESN Aether", false);
+				api.addToFleet(FleetSide.PLAYER, "diable_brisk_cer_Energy", FleetMemberType.SHIP, false);
 				api.addToFleet(FleetSide.PLAYER, "diable_dagger_Standard", FleetMemberType.SHIP, false);
 				api.addToFleet(FleetSide.PLAYER, "diable_eagle_C_Standard", FleetMemberType.SHIP, false);
 				api.addToFleet(FleetSide.PLAYER, "diable_raven_C_Standard", FleetMemberType.SHIP, false);
                 api.addToFleet(FleetSide.PLAYER, "diable_valiant_C_Standard", FleetMemberType.SHIP, false);
 				api.addToFleet(FleetSide.PLAYER, "diable_zephyr_C_Standard", FleetMemberType.SHIP, false);
-				api.addToFleet(FleetSide.PLAYER, "diable_brisk_cer_Energy", FleetMemberType.SHIP, false);
-				api.addToFleet(FleetSide.PLAYER, "diable_coanda_cer_Energy", FleetMemberType.SHIP, false);
 							
 		// Mark both ships as essential - losing either one results
 		// in mission failure. Could also be set on an enemy ship,

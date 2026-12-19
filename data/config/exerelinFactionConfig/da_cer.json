@@ -100,16 +100,17 @@
     ],
 
     "startShipsSuper": [
-        ["diableavionics_versant_standard", "diableavionics_stratus_standard"],
         ["diableavionics_virtuous_carbine", "diableavionics_stratus_standard"],
-        ["diable_versant_EX_Flagship", "diable_vapor_cer_Close_Quarter", "diable_vapor_cer_Close_Quarter", "diableavionics_rime_standard"],
-        ["diable_calm_EX_Flagship", "diableavionics_stratus_standard"],
+        ["diable_versant_EX_Flagship", "diableavionics_stratus_standard"],
+		["diable_vapor_EX_Flagship", "diableavionics_stratus_standard"],
+		["diable_goblin_EX_Flagship", "diableavionics_stratus_standard"],
+		["diable_gust_EX_Flagship", "diableavionics_rime_standard"],
+		["diable_gust_EX2_Flagship", "diableavionics_rime_standard"],
         ["diable_daze_EX_Flagship", "diableavionics_rime_standard"],
-        ["diable_vapor_EX_Flagship", "diable_vapor_cer_Close_Quarter", "diable_vapor_cer_Close_Quarter", "diableavionics_rime_standard"],
-        ["diable_gust_EX_Flagship", "diableavionics_rime_standard"],
-		["diable_pandemonium_EX_Flagship", "diableavionics_rime_standard"],
-		["diable_goblin_EX_Flagship", "diable_vapor_cer_Close_Quarter", "diable_vapor_cer_Close_Quarter", "diableavionics_rime_standard"],
-		["diable_haze_EX_Standard"]
+        ["diable_haze_EX_Standard", "diableavionics_rime_standard"],
+		["diable_storm_EX_Flagship", "diableavionics_rime_standard"],
+		["diable_superrime_EX_Flagship", "diableavionics_rime_standard"],
+		["diable_riptide_EX_Flagship", "diableavionics_rime_standard"],
 	],
 			
     "startSpecialItems": [

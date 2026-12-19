@@ -3,7 +3,7 @@
     "hullId": "diable_valiant_C",
     "hullSize": "FRIGATE",
     "style": "DA_WANZER",
-    "spriteName": "graphics/jg/ships/valiant/diableavionics_valiant.png",
+    "spriteName": "graphics/da/ships/valiant/diableavionics_valiant.png",
     "height": 31,
     "width": 20,
     "center": [

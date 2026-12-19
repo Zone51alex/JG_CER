@@ -2,64 +2,70 @@
   "hullName": "Arbitrator",
   "hullId": "diable_arbitratorX",
   "hullSize": "FIGHTER",
-  "spriteName": "graphics/jg/ships/arbitratorX/diableavionics_arbitrator.png",
+  "spriteName": "graphics/jg/ships/arbitratorX/corvid_arbitrator_cull.png",
   "style": "DA_WANZER",
   "height": 44,
   "width": 28,
   "center": [14, 17],
-  "collisionRadius": 31.5,
-  "shieldCenter": [5, 0],
-  "shieldRadius": 26,
+  "collisionRadius": 26.5,
+  "shieldCenter": [4.5, 0],
+  "shieldRadius": 23.5,
   "viewOffset": 0,
   "builtInWeapons": {
-    "WS0000": "diable_arbitgravedual",
-    "WS0001": "diable_arbitartpistol",
-    "WS0002": "diableavionics_itanolauncher"
+    "WS0000": "diable_miniharvest",
+    "WS0001": "corvid_micromissile"
   },
   "weaponSlots": [
     {
       "id": "WS0000",
       "size": "SMALL",
       "type": "BUILT_IN",
-      "mount": "TURRET",
-      "arc": 10,
+      "mount": "HIDDEN",
+      "arc": 4,
       "angle": 0,
-      "locations": [2.5, -3]
+      "locations": [10, 6]
     },
     {
       "id": "WS0001",
       "size": "SMALL",
       "type": "BUILT_IN",
       "mount": "HIDDEN",
-      "arc": 5,
-      "angle": 0,
-      "locations": [10, 5.5]
-    },
-    {
-      "id": "WS0002",
-      "size": "SMALL",
-      "type": "BUILT_IN",
-      "mount": "HIDDEN",
       "arc": 10,
-      "angle": 180,
-      "locations": [-6.5, -0]
+      "angle": 0,
+      "locations": [6, -4]
     }
   ],
   "engineSlots": [
     {
-      "location": [-13, -0],
-      "length": 20,
+      "location": [-13, 0],
+      "length": 20.5,
       "width": 6,
       "angle": 180,
       "contrailSize": 6,
       "style": "DiableAvionicsTrail"
+    },
+    {
+      "location": [-12, 6.5],
+      "length": 10,
+      "width": 3,
+      "angle": 180,
+      "contrailSize": 3,
+      "style": "DiableAvionicsTrail"
+    },
+    {
+      "location": [-12, -6.5],
+      "length": 10,
+      "width": 3,
+      "angle": 180,
+      "contrailSize": 3,
+      "style": "DiableAvionicsTrail"
     }
   ],
   "bounds": [
-    9.5, 2.5,
-    -11.5, 12.5,
-    -11.5, -12.5,
-    9.5, -2.5,
-    26, -0
+    10, 8,
+    -12, 13,
+    -12, -13,
+    10, -7,
+    26, 1
   ]
 }

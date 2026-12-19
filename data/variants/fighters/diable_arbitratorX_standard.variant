@@ -11,16 +11,16 @@
   "weaponGroups": [
     {
       "autofire": false,
-      "mode": "LINKED",
+      "mode": "ALTERNATING",
       "weapons": {
-        "WS0000": "diable_arbitgravedual"
+        "WS0000": "diable_miniharvest"
       }
     },
     {
       "autofire": true,
       "mode": "LINKED",
       "weapons": {
-        "WS0001": "diableavionics_warlusthead"
+        "WS0001": "corvid_micromissile"
       }
     }
   ],

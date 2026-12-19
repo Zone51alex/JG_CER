@@ -1,6 +1,6 @@
 {
     "displayName": "Standard",
-    "fluxCapacitors": 22,
+    "fluxCapacitors": 24,
     "fluxVents": 30,
     "goalVariant": true,
     "hullId": "diable_gust_cer",
@@ -58,7 +58,7 @@
         },
     ],
     "wings": [
-        "diableavionics_frost_wing",
+        "diableavionics_arbitrator_wing",
     ],
     "modules": [],
 }

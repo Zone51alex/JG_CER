@@ -1,25 +1,25 @@
 {
   "id": "diableavionics_versant_EX_harvestC_RIGHT",
   "specClass": "projectile",
-  "projectileSpecId": "diableavionics_virtuousCarbine_shot",
+  "projectileSpecId": "diableavionics_JetLagCarbine_shot",
   "type": "ENERGY",
   "size": "MEDIUM",
   "displayArcRadius": 500,
-  "turretSprite": "graphics/jg/ships/jetlag/diableavionics_versant_gunRight.png",
-  "hardpointSprite": "graphics/jg/ships/jetlag/diableavionics_versant_gunRight.png",
+  "turretSprite": "graphics/jg/ships/jetlag/diableavionics_Goblin_sickleRight.png",
+  "hardpointSprite": "graphics/jg/ships/jetlag/diableavionics_Goblin_sickleRight.png",
   "visualRecoil": 1.5,
   "renderHints": [
     RENDER_BARREL_BELOW
   ],
   "turretOffsets": [
-    35.5,
+    31.5,
     -4
   ],
   "turretAngleOffsets": [
     0
   ],
   "hardpointOffsets": [
-    54.5,
+    50.5,
     -4
   ],
   "hardpointAngleOffsets": [

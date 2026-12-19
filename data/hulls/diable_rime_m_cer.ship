@@ -2,7 +2,7 @@
   "hullName": "Rime",
   "hullId": "diable_rime_m_cer",
   "hullSize": "CRUISER",
-  "spriteName": "graphics/jg/ships/diableavionics_rime_military.png",
+  "spriteName": "graphics/jg/ships/diableavionics_rime_m.png",
   "style": "HIGH_TECH",
   "height": 286,
   "width": 172,
@@ -12,7 +12,8 @@
   "shieldRadius": 153,
   "viewOffset": 0,
   "builtInMods": [
-    "ground_support"
+    "ground_support",
+	"diableavionics_compactdecksExtra"
   ],
   "builtInWeapons": {
     "WS0002": "diableavionics_microbuiltin",
